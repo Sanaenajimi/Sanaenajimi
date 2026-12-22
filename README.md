@@ -10,7 +10,7 @@ At Sanofi and Adragos Pharma, I used Python and OCR to cut a maintenance team's 
 
 | Project | Question | Methods |
 | --- | --- | --- |
-| [**FocusLens**](https://github.com/Sanaenajimi/focuslens_app) | How can a camera distinguish a blink from prolonged eye closure? | PyTorch · MediaPipe · ONNX |
+| [**FocusLens**](https://github.com/Sanaenajimi/focuslens_app) | How can a camera detect a driver drowsiness? |CNN · PyTorch · MediaPipe · ONNX |
 | [**SolarLens**](https://github.com/Sanaenajimi/Solarlens) | Which parts of a solar panel image influence the model's prediction? | ResNet-50 · Grad-CAM |
 | [**Dior Beauty**](https://github.com/Sanaenajimi/Dior_Sales_tracker) | How long does a new product sustain its launch momentum? | Exponential smoothing · Kaplan–Meier |
 | [**Client insights**](https://github.com/Sanaenajimi/vca-client-insight-dashboard) | Which customer cohorts return for another purchase? | SQL · RFM segmentation |
